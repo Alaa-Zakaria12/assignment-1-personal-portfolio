@@ -1,0 +1,222 @@
+/* general */
+* {
+    box-sizing: border-box;
+}
+body, h1 {
+    margin: 0px;
+}
+body {
+    background-color: #F3F5F8;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+h2 {
+    color: #18487B;
+    margin-top: 0;
+}
+hr {
+    border: none;
+    height: 1px;
+    background-color: #D6E6F5;
+    margin: 15px 0;
+}
+button {
+    border: none;
+}
+.container {
+    width: 70%;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15);
+}
+
+/* navBar */
+.nav-bar {
+    color: #F3F5F8;
+    background-color: #18487B;
+    text-align: center;
+    padding: 35px 25px;
+}
+.nav-bar p {
+    opacity: .85;
+    margin-bottom: 25px;
+}
+.nav-bar a {
+    text-decoration: none;
+    color: white;
+    background-color: #2B5788;
+    margin: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    padding: 8px 18px;
+    display: inline-block;
+    font-size: 14px;
+}
+
+/* about section */
+#about .container {
+    background-color: #ffffff;
+    padding: 30px 35px;
+}
+.about-table {
+    width: 100%;
+    margin-top: 15px;
+}
+#about .my-img {
+    width: 190px;
+}
+#about .my-img img {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    box-shadow: 0px 4px 12px 0px rgba(173, 216, 230, 0.55);
+}
+#about .my-info {
+    padding-left: 20px;
+    color: rgb(84, 83, 83);
+}
+#about .my-info span {
+    color: #18487B;
+    font-weight: bold;
+}
+#about .my-info button {
+    padding: 12px 22px;
+    border-radius: 8px;
+    background-color: #1A62B0;
+    margin-top: 10px;
+}
+#about .my-info button a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* skills section */
+#skills.container {
+    background-color: #ffffff;
+    padding: 30px 35px;
+}
+#skills .my-skills-head p {
+    color: #4A5568;
+    margin-bottom: 20px;
+}
+.skills-table {
+    width: 100%;
+}
+.skills-table td {
+    width: 25%;
+}
+#skills .skills-cards {
+    background-color: #F8FBFF;
+    padding: 25px 20px;
+    margin: 0 8px;
+    border-radius: 12px;
+    text-align: left;
+    border: 1px solid #E1EFFA;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.04);
+}
+#skills .skills-cards h3 {
+    color: #185A9D;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+#skills .skills-cards p {
+    color: #333333;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* experience section */
+#experience .container {
+    background-color: #ffffff;
+    padding: 30px 35px;
+}
+.experience-card {
+    border: 1px solid #E1EFFA;
+    border-left: 4px solid #1A62B0;
+    border-radius: 10px;
+    padding: 20px 25px;
+    margin-top: 20px;
+    background-color: #ffffff;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.03);
+}
+.exp-header-table {
+    width: 100%;
+}
+.exp-icon {
+    width: 75px;
+}
+.exp-icon img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    background-color: #F3F5F8;
+}
+.exp-details {
+    padding-left: 15px;
+}
+.exp-details h3 {
+    margin: 0 0 5px 0;
+    color: #222222;
+    font-size: 17px;
+}
+.exp-details .company {
+    display: block;
+    color: #1A62B0;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+.exp-details .date {
+    display: block;
+    color: #718096;
+    font-size: 13px;
+}
+.exp-desc {
+    color: #4A5568;
+    font-size: 14px;
+    margin: 15px 0 0 0;
+    line-height: 1.5;
+}
+
+/* contact section */
+#contact .container {
+    background-color: #18487B;
+    color: #ffffff;
+    padding: 30px 35px;
+}
+#contact h2 {
+    color: #ffffff;
+}
+#contact hr {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+#contact p {
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+.contact-links a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #2B5788;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+/* footer */
+.footer {
+    color: white;
+    background-color: #0e2d4e;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.footer span {
+    color: #429aff;
+    font-weight: bold;
+}
